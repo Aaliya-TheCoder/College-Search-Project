@@ -1,0 +1,75 @@
+body{
+    height: 100vh;
+    background-color: #FFF7CD;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+#list{
+    list-style: none;
+    display: none;
+}
+h1{
+    color: #F57799;
+}
+h2{
+    color: #F57799;
+}
+#input{
+    background-color: #FB9B8F;
+    border-radius: 10px;
+    height: 25px;
+    width: 200px;
+    border: none;
+}
+input::placeholder{
+    color:white;
+    font-size: 16px;
+}
+button{
+    border-radius: 10px;
+    height: 30px;
+    width: 60px;
+    border: none;
+    background-color: #FB9B8F;
+    color:white;
+
+}
+.allele{
+    background-color: #FDC3A1;
+    border-radius: 15px;
+    border: none;
+    box-shadow: 4px 4px 8px #FF7070 ;
+}
+.ele{
+    color:#FF7070;
+}
+.load{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 5px solid #eee;
+    border-top: 5px solid #3498db;
+    animation: spin 1s linear infinite;
+    margin-top: 10px;
+    display: none;
+}
+@keyframes spin{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.fade-in{
+    opacity: 0;
+    transform: translateY(10px);
+    animation: fadein 0.5s ease-in forwards;
+}
+@keyframes fadein{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+}
